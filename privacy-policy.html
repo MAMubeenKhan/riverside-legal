@@ -48,7 +48,6 @@
       <li><strong>Crash and diagnostic data</strong> — device model, operating system version and stack traces, collected automatically if the app crashes, so the fault can be found and fixed.</li>
       <li><strong>Device and app identifiers</strong> — a per-install identifier used to group the events above into sessions, and an advertising identifier where advertising features are enabled.</li>
       <li><strong>Purchase records</strong> — if you buy an in-app item, the store you bought it through shares a receipt with us so the item can be unlocked. <strong>Your payment card details never reach us.</strong></li>
-      <li><strong>Push token</strong> — only if you allow notifications, so we can tell you what your agency earned while you were away.</li>
     </ul>
   </section>
 
@@ -67,23 +66,24 @@
           <tr><td>Google Firebase Crashlytics</td><td>Crash and stability reporting</td><td>Device model, OS version, stack traces</td></tr>
           <tr><td>RevenueCat</td><td>Managing in-app purchases and entitlements</td><td>Purchase receipts, anonymous app user ID</td></tr>
           <tr><td>Google Play Billing</td><td>Payment processing</td><td>Purchase receipts (no card data reaches us)</td></tr>
-          <tr><td>OneSignal</td><td>Push notifications, such as offline-earnings reminders</td><td>Device push token</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="table-scroll">
       <table>
-        <caption>Used only where advertising features are enabled</caption>
+        <caption>Not enabled yet, and listed so this page stays ahead of the app rather than behind it</caption>
         <thead>
           <tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Data involved</th></tr>
         </thead>
         <tbody>
-          <tr><td>AppLovin MAX</td><td>Ad mediation</td><td>Advertising ID, ad interaction events</td></tr>
-          <tr><td>Networks mediated by AppLovin MAX</td><td>Ad demand</td><td>Advertising ID, ad interaction events</td></tr>
+          <tr><td>AppLovin MAX, and the networks it mediates</td><td>Ad mediation and demand</td><td>Advertising ID, ad interaction events</td></tr>
+          <tr><td>OneSignal</td><td>Push notifications, such as offline-earnings reminders</td><td>Device push token</td></tr>
         </tbody>
       </table>
     </div>
+
+    <p><strong>Nothing in the second table is running in the current release.</strong> The app shows no third-party ads and sends no push notifications today. This page and the Google Play data-safety declaration will both be updated in the same release that enables them, so the two never disagree.</p>
 
     <p>Where required, players in the EU and UK are shown a consent prompt on first launch to manage advertising and analytics consent under the GDPR. On iOS, Apple's App Tracking Transparency prompt lets you decline tracking used for ad personalisation; declining does not stop you playing.</p>
   </section>
@@ -96,7 +96,6 @@
       <li>To process in-app purchases you choose to make, and to restore them if you reinstall.</li>
       <li>To understand aggregate player behaviour — which upgrades are popular, where players stop — so the game can be improved.</li>
       <li>To diagnose and fix crashes.</li>
-      <li>To send re-engagement notifications about earnings accumulated while you were away, if you have allowed them.</li>
     </ul>
     <p><strong>We do not sell your personal information.</strong></p>
   </section>
@@ -122,7 +121,7 @@
   <section id="retention">
     <h2>Data retention</h2>
     <p>Gameplay data stored locally persists on your device until you uninstall the app, clear its data, or use <strong>Delete my data</strong> in Settings.</p>
-    <p>Analytics events held by Firebase are retained for 14 months, after which they are deleted or aggregated. Crash reports are retained for 90 days. Purchase records are kept for as long as needed to honour the purchase and to meet tax and accounting obligations. Push tokens are deleted when you disable notifications or uninstall the app.</p>
+    <p>Analytics events held by Firebase are retained for 14 months, after which they are deleted or aggregated. Crash reports are retained for 90 days. Purchase records are kept for as long as needed to honour the purchase and to meet tax and accounting obligations.</p>
   </section>
 
   <section id="changes">
