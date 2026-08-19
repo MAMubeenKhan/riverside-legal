@@ -1,0 +1,187 @@
+/* Riverside Files — the legal pages Google Play links to.
+ *
+ * Palette is the game's own (GDD A3): warm cream, teal, mustard. Shared by
+ * every page in this folder so the privacy policy and the deletion page
+ * cannot drift apart visually — a reviewer opening both should see one
+ * document set, not two pages that happen to be about the same app. */
+
+:root {
+  --bg: #faf6ee;
+  --surface: #f2ead9;
+  --ink: #241d15;
+  --ink-soft: #5c5142;
+  --rule: #ddd0b4;
+  --accent: #2f6e66;
+  --accent-soft: #e4efec;
+  --amber: #9c6821;
+  --amber-soft: #f6ead4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17140f;
+    --surface: #1f1b14;
+    --ink: #ece4d4;
+    --ink-soft: #b3a68c;
+    --rule: #38321f;
+    --accent: #6fbcaf;
+    --accent-soft: #22322d;
+    --amber: #d9a24f;
+    --amber-soft: #332818;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Source Sans 3", -apple-system, "Segoe UI", Roboto, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 0;
+  padding: 0 20px 96px;
+}
+
+h1, h2 {
+  font-family: Bitter, Georgia, "Iowan Old Style", serif;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+.wrap { max-width: 690px; margin: 0 auto; }
+
+header.doc-head {
+  padding: 56px 0 28px;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  color: var(--amber);
+  font-weight: 600;
+}
+
+h1 { font-size: 36px; font-weight: 600; margin: 0; }
+
+.dek {
+  color: var(--ink-soft);
+  font-size: 15px;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary {
+  margin-top: 20px;
+  padding: 18px 20px;
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 4px 4px 0;
+  font-size: 16px;
+}
+.summary p { margin: 0 0 10px; max-width: none; }
+.summary p:last-child { margin-bottom: 0; }
+
+nav.toc {
+  margin: 32px 0 8px;
+  padding: 20px 22px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+nav.toc .eyebrow { display: block; margin-bottom: 10px; }
+nav.toc ol {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 15px;
+  columns: 2;
+  column-gap: 24px;
+}
+nav.toc li { break-inside: avoid; margin-bottom: 6px; }
+nav.toc a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+nav.toc a:hover, nav.toc a:focus-visible {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+
+section { padding: 34px 0; border-bottom: 1px solid var(--rule); }
+section:last-of-type { border-bottom: none; }
+
+h2 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
+
+p { margin: 0 0 14px; max-width: 64ch; }
+p:last-child { margin-bottom: 0; }
+
+ul, ol.steps { margin: 0 0 14px; padding-left: 22px; max-width: 64ch; }
+li { margin-bottom: 8px; }
+
+.table-scroll { overflow-x: auto; margin: 6px 0 18px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  min-width: 460px;
+}
+th, td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+th {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 13px;
+  color: var(--ink-soft);
+  padding-bottom: 8px;
+}
+
+a { color: var(--accent); }
+
+.badge {
+  display: inline-block;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 100px;
+  margin-bottom: 6px;
+}
+
+.callout {
+  margin: 18px 0;
+  padding: 16px 18px;
+  background: var(--amber-soft);
+  border: 1px solid var(--amber);
+  border-radius: 4px;
+  font-size: 16px;
+}
+.callout p { margin: 0; max-width: none; }
+
+address { font-style: normal; line-height: 1.7; }
+
+footer {
+  padding-top: 36px;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
