@@ -1,0 +1,6 @@
+:root{color-scheme:light dark;--bg:#fff6e5;--ink:#3e2418;--link:#b34700}
+@media (prefers-color-scheme:dark){:root{--bg:#2a1a12;--ink:#fff0dc;--link:#ffb45c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.7rem;line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}
+a{color:var(--link)}li{margin:.3rem 0}
