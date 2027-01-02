@@ -1,25 +1,215 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
 <title>Riverside Files Privacy Policy</title>
-<meta name="description" content="Privacy policy for the Riverside Files mobile game: what is collected, which services are used, and how to delete your data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+<style>
+  /* Palette is the game's own — GDD A3's warm cream, teal and amber, the
+     colours the office is actually painted in. */
+  :root {
+    --bg: #faf6ee;
+    --surface: #f2ead9;
+    --ink: #241d15;
+    --ink-soft: #5c5142;
+    --rule: #ddd0b4;
+    --accent: #2f6e66;
+    --accent-soft: #e4efec;
+    --amber: #9c6821;
+    --amber-soft: #f6ead4;
+    --code-bg: #efe6d2;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17140f;
+      --surface: #1f1b14;
+      --ink: #ece4d4;
+      --ink-soft: #b3a68c;
+      --rule: #38321f;
+      --accent: #6fbcaf;
+      --accent-soft: #22322d;
+      --amber: #d9a24f;
+      --amber-soft: #332818;
+      --code-bg: #241f16;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #17140f;
+    --surface: #1f1b14;
+    --ink: #ece4d4;
+    --ink-soft: #b3a68c;
+    --rule: #38321f;
+    --accent: #6fbcaf;
+    --accent-soft: #22322d;
+    --amber: #d9a24f;
+    --amber-soft: #332818;
+    --code-bg: #241f16;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", -apple-system, "Segoe UI", Roboto, system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    margin: 0;
+    padding: 0 20px 96px;
+  }
+
+  h1, h2 {
+    font-family: Bitter, Georgia, "Iowan Old Style", serif;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  .wrap { max-width: 690px; margin: 0 auto; }
+
+  header.doc-head {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 12px;
+    color: var(--amber);
+    font-weight: 600;
+  }
+
+  h1 { font-size: 36px; font-weight: 600; margin: 0; }
+
+  .dek {
+    color: var(--ink-soft);
+    font-size: 15px;
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .summary {
+    margin-top: 20px;
+    padding: 18px 20px;
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 4px 4px 0;
+    font-size: 16px;
+  }
+  .summary p { margin: 0 0 10px; max-width: none; }
+  .summary p:last-child { margin-bottom: 0; }
+
+  nav.toc {
+    margin: 32px 0 8px;
+    padding: 20px 22px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+  }
+
+  nav.toc .eyebrow { display: block; margin-bottom: 10px; }
+
+  nav.toc ol {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 15px;
+    columns: 2;
+    column-gap: 24px;
+  }
+
+  nav.toc li { break-inside: avoid; margin-bottom: 6px; }
+
+  nav.toc a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  nav.toc a:hover, nav.toc a:focus-visible {
+    border-bottom-color: var(--accent);
+    color: var(--accent);
+  }
+
+  section { padding: 34px 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: none; }
+
+  h2 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
+
+  p { margin: 0 0 14px; max-width: 64ch; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0 0 14px; padding-left: 22px; max-width: 64ch; }
+  li { margin-bottom: 8px; }
+
+  .table-scroll { overflow-x: auto; margin: 6px 0 18px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    min-width: 460px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  th {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+
+  caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 13px;
+    color: var(--ink-soft);
+    padding-bottom: 8px;
+  }
+
+  a { color: var(--accent); }
+
+  .badge {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 100px;
+    margin-bottom: 6px;
+  }
+
+  address {
+    font-style: normal;
+    line-height: 1.7;
+  }
+
+  footer {
+    padding-top: 36px;
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
 <div class="wrap">
   <header class="doc-head">
     <span class="eyebrow">Riverside Files</span>
     <h1>Privacy Policy</h1>
-    <p class="dek">Effective 19 August 2026 · Last updated 19 August 2026</p>
+    <p class="dek">Effective 2 January 2027 · Last updated 2 January 2027</p>
 
     <div class="summary">
-      <p><strong>The short version.</strong> Riverside Files has no accounts and never asks for your name or email. Your entire save lives on your own device.</p>
-      <p>What does leave the device is anonymous gameplay analytics, crash reports, and — if you buy something or allow notifications — a purchase receipt and a push token. We do not sell your personal information.</p>
+      <p><strong>The short version.</strong> You can play Riverside Files without giving us your name or email. Your game is saved on your own device, encrypted. It is copied to our server only if you turn on cloud save.</p>
+      <p>What leaves the device: gameplay statistics, crash reports, purchase receipts, data used to show and measure ads, and the number of cases you solve each week, which appears on a leaderboard under a made-up name. You can erase your game and your online data from <strong>Settings → Delete my data</strong>. We do not sell your personal information for money; ad networks do receive data to show ads, as described below.</p>
     </div>
   </header>
 
@@ -29,82 +219,87 @@
       <li><a href="#collect">Information we collect</a></li>
       <li><a href="#services">Third-party services</a></li>
       <li><a href="#use">How we use information</a></li>
-      <li><a href="#local">Local storage and offline play</a></li>
+      <li><a href="#local">Your saved game and cloud save</a></li>
+      <li><a href="#community">Leaderboard and clubs</a></li>
       <li><a href="#children">Children's privacy</a></li>
       <li><a href="#rights">Your rights</a></li>
       <li><a href="#retention">Data retention</a></li>
       <li><a href="#changes">Changes to this policy</a></li>
       <li><a href="#contact">Contact us</a></li>
-      <li><a href="delete-data.html">Delete your data</a></li>
     </ol>
   </nav>
 
   <section id="collect">
     <h2>Information we collect</h2>
-    <p>Riverside Files does not require an account. We do not ask you for your name, email address, or any other directly identifying information in order to play.</p>
-    <p>The following is collected automatically as part of normal operation:</p>
+    <p>You do not need to sign in to play, and we do not ask for your name.</p>
+    <p>Collected automatically while you play:</p>
     <ul>
-      <li><strong>Gameplay analytics events</strong> — session length, progress milestones such as unlocking a room or retiring a city, and whether an ad was watched or a purchase made. Used to understand how the game is played and where players get stuck.</li>
-      <li><strong>Crash and diagnostic data</strong> — device model, operating system version and stack traces, collected automatically if the app crashes, so the fault can be found and fixed.</li>
-      <li><strong>Device and app identifiers</strong> — a per-install identifier used to group the events above into sessions, and an advertising identifier where advertising features are enabled.</li>
-      <li><strong>Purchase records</strong> — if you buy an in-app item, the store you bought it through shares a receipt with us so the item can be unlocked. <strong>Your payment card details never reach us.</strong></li>
+      <li><strong>Gameplay statistics</strong>: session length, progress such as opening a room or moving to a new city, and whether an ad was watched or a purchase made. Used to understand how the game is played and where players get stuck.</li>
+      <li><strong>Crash and diagnostic data</strong>: device model, operating system version and technical details of the fault, so it can be fixed.</li>
+      <li><strong>Device and advertising identifiers, and your IP address</strong>: a per-install identifier that groups the statistics above, and an advertising identifier used to show ads and to measure our own ad campaigns.</li>
+      <li><strong>An anonymous player account</strong>: a random identifier, created so your weekly case count can be added to the shared goal and the leaderboard. See <a href="#community">Leaderboard and clubs</a>.</li>
+    </ul>
+    <p>Collected only if you choose to:</p>
+    <ul>
+      <li><strong>Email address, your saved game, and, where Google or Apple shares it, your account name and picture</strong>: only if you turn on cloud save and sign in with Google or Apple. Apple lets you hide your address, and a hidden one works.</li>
+      <li><strong>Purchase records</strong>: if you buy something, the store sends a receipt so the item can be delivered. <strong>Your payment card details never reach us.</strong></li>
+      <li><strong>Club membership and club messages</strong>: only if you join a club.</li>
     </ul>
   </section>
 
   <section id="services">
     <h2>Third-party services</h2>
-    <p>Each service below operates under its own privacy policy, and we encourage you to review them. The list is split by what is actually running, because a policy that lists services an app does not use is as unhelpful as one that omits services it does.</p>
+    <p>The game uses the services below. Each has its own privacy policy.</p>
 
     <div class="table-scroll">
       <table>
-        <caption>Active in the current release</caption>
+        <caption>Services in use</caption>
         <thead>
           <tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Data involved</th></tr>
         </thead>
         <tbody>
-          <tr><td>Google Firebase Analytics</td><td>Gameplay and product analytics</td><td>App usage events, per-install identifier</td></tr>
-          <tr><td>Google Firebase Crashlytics</td><td>Crash and stability reporting</td><td>Device model, OS version, stack traces</td></tr>
-          <tr><td>RevenueCat</td><td>Managing in-app purchases and entitlements</td><td>Purchase receipts, anonymous app user ID</td></tr>
-          <tr><td>Google Play Billing</td><td>Payment processing</td><td>Purchase receipts (no card data reaches us)</td></tr>
+          <tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Gameplay statistics, crash reports, and adjusting the game without an update</td><td>App usage events, per-install identifier, device model, OS version, crash details</td></tr>
+          <tr><td>Google Firebase (Authentication, Firestore)</td><td>The anonymous player account, the leaderboard and clubs, and cloud save if you turn it on</td><td>Random player identifier, weekly case count, made-up name, club membership and messages. With cloud save: email address, sign-in details and your saved game</td></tr>
+          <tr><td>RevenueCat</td><td>Delivering and restoring purchases</td><td>Purchase receipts, anonymous purchase identifier</td></tr>
+          <tr><td>Google Play and the Apple App Store</td><td>Payment</td><td>Purchase details. No card data reaches us</td></tr>
+          <tr><td><a href="https://appodeal.com/privacy-policy/">Appodeal</a> (Android)</td><td>Chooses which ad network fills each ad, and shows the consent form where one is required</td><td>Advertising identifier, IP address, device information, ad interactions</td></tr>
+          <tr><td>Google AdMob</td><td>Shows ads, and on iOS the consent form where one is required</td><td>Advertising identifier, IP address, device information, ad interactions</td></tr>
+          <tr><td>Ad networks that work through Appodeal (Android), including Amazon, AppLovin, BidMachine, BIGO Ads, Chartboost, DT Exchange, InMobi, ironSource and LevelPlay, Meta Audience Network, Mintegral, MobileFuse, Moloco, myTarget, Ogury, Pangle, PubMatic, Smaato, Start.io, TaurusX, Unity Ads, Verve, Vungle, Yandex and zMaticoo</td><td>Show ads</td><td>Advertising identifier, IP address, device information, ad interactions</td></tr>
+          <tr><td><a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer</a> (Android)</td><td>Measures which ad campaign, if any, led to an install</td><td>Advertising identifier, IP address, install and in-app events</td></tr>
+          <tr><td><a href="https://www.facebook.com/privacy/policy/">Meta</a> (Android)</td><td>Measures our own ad campaigns on Facebook and Instagram</td><td>Advertising identifier, IP address, install and launch events</td></tr>
+          <tr><td>OneSignal (version 1.1.0 and older only)</td><td>Push notifications</td><td>Device push token</td></tr>
         </tbody>
       </table>
     </div>
 
-    <div class="table-scroll">
-      <table>
-        <caption>Not enabled yet, and listed so this page stays ahead of the app rather than behind it</caption>
-        <thead>
-          <tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Data involved</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>AppLovin MAX, and the networks it mediates</td><td>Ad mediation and demand</td><td>Advertising ID, ad interaction events</td></tr>
-          <tr><td>OneSignal</td><td>Push notifications, such as offline-earnings reminders</td><td>Device push token</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p><strong>Nothing in the second table is running in the current release.</strong> The app shows no third-party ads and sends no push notifications today. This page and the Google Play data-safety declaration will both be updated in the same release that enables them, so the two never disagree.</p>
-
-    <p>Where required, players in the EU and UK are shown a consent prompt on first launch to manage advertising and analytics consent under the GDPR. On iOS, Apple's App Tracking Transparency prompt lets you decline tracking used for ad personalisation; declining does not stop you playing.</p>
+    <p>Reminders in current versions are set by the game on your own device. They do not use a push service.</p>
+    <p>Where the law requires it, for example in the EU and the UK, a consent form for advertising is shown when the game starts, and you can change your answer later under <strong>Settings → Ad privacy options</strong>. On iOS, Apple's App Tracking Transparency prompt lets you decline tracking. You can reset or turn off the advertising identifier in your phone's settings. Declining does not stop you playing.</p>
   </section>
 
   <section id="use">
     <h2>How we use information</h2>
     <ul>
-      <li>To run the game, including the offline-earnings calculation tied to your device's local save.</li>
-      <li>To serve and measure the optional rewarded ads and the interstitials shown at natural breaks.</li>
-      <li>To process in-app purchases you choose to make, and to restore them if you reinstall.</li>
-      <li>To understand aggregate player behaviour — which upgrades are popular, where players stop — so the game can be improved.</li>
-      <li>To diagnose and fix crashes.</li>
+      <li>To run the game and keep your progress, including the cloud copy if you turned it on.</li>
+      <li>To run the weekly shared goal, the leaderboard and clubs.</li>
+      <li>To show and measure the optional rewarded ads and the ads at natural breaks, and to measure our own ad campaigns.</li>
+      <li>To deliver purchases, and to restore them if you reinstall.</li>
+      <li>To understand how players in general play, so the game can be improved.</li>
+      <li>To find and fix crashes.</li>
     </ul>
-    <p><strong>We do not sell your personal information.</strong></p>
+    <p><strong>We do not sell your personal information for money.</strong> Some laws, such as California's, also count sharing identifiers with ad networks as "selling" or "sharing". You can limit this with the choices described above.</p>
   </section>
 
   <section id="local">
-    <h2>Local storage and offline play</h2>
-    <p>Your case fees, equipment, hired detectives and every other piece of progress are saved locally on your device, in encrypted form. This local save is what allows cases to keep resolving, and offline earnings to keep accruing, while the app is closed.</p>
-    <p>That save is not currently backed up to our servers. Uninstalling the app or clearing its data will erase it permanently, and we cannot recover it for you. If cross-device sync is introduced in a future update, this policy will be updated before it ships.</p>
-    <p>You can erase everything the app holds at any time from <strong>Settings → Delete my data</strong>.</p>
+    <h2>Your saved game and cloud save</h2>
+    <p>Your progress is saved on your device in encrypted form.</p>
+    <p><strong>Cloud save is off unless you turn it on.</strong> While it is off, your saved game stays on this device. Uninstalling the app or clearing its data then erases it for good, and we cannot recover it.</p>
+    <p>If you sign in with Google or Apple in Settings, we keep one copy of your saved game in Google Cloud Firestore. Access rules allow only your own account to read or change it. Signing out leaves the game on your device untouched, and the cloud copy stays until you delete it.</p>
+  </section>
+
+  <section id="community">
+    <h2>Leaderboard and clubs</h2>
+    <p>The game sends the number of cases you solved this week to our server. <strong>Other players can see this number</strong> next to a name the game makes up for you. You cannot type a name, and your email or real name is never shown.</p>
+    <p>If you join a club, its members can see that you are in it and the messages you send. Messages are chosen from a fixed list; there is no free text.</p>
   </section>
 
   <section id="children">
@@ -115,13 +310,14 @@
   <section id="rights">
     <h2>Your rights</h2>
     <p>Depending on where you live, you may have the right to access, correct, delete or export the information we hold about you, and to object to or restrict certain processing — for example under the GDPR in the EU and UK, or the CCPA and CPRA in California.</p>
-    <p>To exercise any of these rights, contact us using the details below. Because what we hold is device-linked identifiers rather than named accounts, we may need to ask you for something that helps us locate the relevant records, such as your device's advertising identifier.</p>
+    <p><strong>You can delete your data yourself</strong> in <strong>Settings → Delete my data</strong>. This erases the game on your device, the cloud copy, your sign-in account with us, your leaderboard entries and your club membership. It needs an internet connection; if something cannot be deleted, the game tells you and lets you try again. Messages you sent in clubs you had already left may remain, shown under your made-up name.</p>
+    <p>To exercise any of these rights, contact us using the details below. Most of what we hold is linked to an identifier and not to a name, so we may need to ask for something that helps us find the records, such as your device's advertising identifier.</p>
   </section>
 
   <section id="retention">
     <h2>Data retention</h2>
-    <p>Gameplay data stored locally persists on your device until you uninstall the app, clear its data, or use <strong>Delete my data</strong> in Settings.</p>
-    <p>Analytics events held by Firebase are retained for 14 months, after which they are deleted or aggregated. Crash reports are retained for 90 days. Purchase records are kept for as long as needed to honour the purchase and to meet tax and accounting obligations.</p>
+    <p>Your game stays on your device until you uninstall the app, clear its data, or use <strong>Delete my data</strong>.</p>
+    <p>The cloud copy, leaderboard entries and club data are kept until you delete them. Gameplay statistics held by Firebase are kept for 14 months, and crash reports for 90 days. Advertising and measurement companies keep data under their own policies. Purchase records are kept for as long as needed to honour the purchase and to meet tax and accounting obligations.</p>
   </section>
 
   <section id="changes">
@@ -142,10 +338,8 @@
   </section>
 
   <footer>
-    Riverside Files is an idle detective game for Android. This policy covers
-    the mobile app and nothing else. See also
-    <a href="delete-data.html">how to delete your data</a>.
+    Riverside Files is an idle detective game. This policy covers the mobile app.
   </footer>
 </div>
-</body>
-</html>
+
+</body></html>
